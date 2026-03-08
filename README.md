@@ -1,5 +1,3 @@
-<img width="1281" height="1399" alt="Website online" src="https://github.com/user-attachments/assets/b63e5653-9e7f-4e06-8831-5297687ed4f4" /># AWS-S3-static-website-hosting
-
 ## Project Overview
 Hosting a static website using Amazon S3 
 
